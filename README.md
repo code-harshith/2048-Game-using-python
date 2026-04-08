@@ -1,0 +1,2 @@
+This is a game called 2048 the main agenda of this game is to add the numbers upto a certain point for example(2+2,4+4,8+8.....) the number seris continuous upto 2048 
+The score is evaluated in real time.This is not a self made project i have done this project to gain experience how the flow of python works and evalute my performance and to see what challenges will be faced during the making and execution of project.
